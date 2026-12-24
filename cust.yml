@@ -6,5 +6,5 @@ cust_summary:
     platform: ptp
     env_codes:
       prod: ["1"]
-      sit: ["1"]
+      sit: ["1", "2"]
       dev: ["1"]
