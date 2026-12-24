@@ -1,0 +1,10 @@
+cust_summary:
+  dwl:
+    default_region: us-east-1
+    default_short_region: nv
+    default_timezone: "Europe/Dublin"
+    platform: ptp
+    env_codes:
+      prod: ["1"]
+      sit: ["1"]
+      dev: ["1"]
